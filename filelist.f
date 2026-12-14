@@ -1,0 +1,14 @@
+rtl/riscv_pkg.sv
+rtl/program_counter.sv
+rtl/inst_mem.sv
+rtl/data_mem.sv
+rtl/reg_file.sv
+rtl/imm_gen.sv
+rtl/alu_logic.sv
+rtl/branch_comp.sv
+rtl/control_unit.sv
+rtl/pipe_reg.sv
+rtl/fwd_logic.sv
+rtl/hazard_detection.sv
+rtl/top_single_cycle.sv
+rtl/top_pipeline.sv

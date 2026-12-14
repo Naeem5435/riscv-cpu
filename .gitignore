@@ -1,0 +1,9 @@
+# Lab manuals and my notes on them stay private (the manuals are not to be shared)
+manuals/
+DESIGN_NOTES.md
+
+# Build output
+__pycache__/
+*.vcd
+*.vvp
+obj_dir/

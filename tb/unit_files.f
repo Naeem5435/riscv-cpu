@@ -1,0 +1,12 @@
+tb/program_counter_tb.sv
+tb/inst_mem_tb.sv
+tb/data_mem_tb.sv
+tb/reg_file_tb.sv
+tb/imm_gen_tb.sv
+tb/alu_logic_tb.sv
+tb/branch_comp_tb.sv
+tb/control_unit_tb.sv
+tb/pipe_reg_tb.sv
+tb/fwd_logic_tb.sv
+tb/hazard_detection_tb.sv
+tb/unit_tb.sv
